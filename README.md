@@ -3,6 +3,8 @@
 A tiny instant-replay clipper for Windows, like NVIDIA ShadowPlay's Instant Replay.
 It runs in the system tray. Press **Alt+F10** and it saves the last 20 seconds as an MP4.
 
+![Replay window: settings on the left, your clips on the right](docs/screenshot.png)
+
 ## Download
 
 1. Go to the **Releases** page (right side of this GitHub page) and download `Replay.exe` from the latest version.
